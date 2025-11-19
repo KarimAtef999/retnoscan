@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "333751551447",
+    "project_id": "retnoscan-cc320",
+    "storage_bucket": "retnoscan-cc320.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333751551447:android:0598dde04affbce210b792",
+        "android_client_info": {
+          "package_name": "com.example.retnoscan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByG9MXHeveXw89MsD587xTtu-sY0ZDsfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
